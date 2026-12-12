@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-MoneyCare · 個人財務統合 App(repo Galen-Chu/MONEY-Management)——記帳為核心,發票/貸款/資產/帳務資料半自動歸集,**金融資料 100% 本機**。Expo SDK 57 + TypeScript strict,沿用 TIME-Management(TimeCare)技術棧與工程模式。主線 P0(骨架+記帳)、P0.6/P0.7/P0.8(UI 改版 Uniconsign**含深色模式**/iOS TestFlight 管線/備份)、P1 貸款、P2 消費(發票+現金流)、P3 資產、P4 CSV 匯入皆已完成;2026-11-25 收尾歸檔:優化三項(分類月預算/定期交易/帳戶明細)+**P6 通知管理批次一**(簡訊貼上+待確認草稿)+**P5 載具發票查詢**(mock 可測全功能;連線卡 appID/統編)+**深色模式**(P0.6 批次三)+表單層 RNTL(push `e5a22f9`;verify **207 測**全綠、35 suites、七分頁)。
+MoneyCare · 個人財務統合 App(repo Galen-Chu/MONEY-Management)——記帳為核心,發票/貸款/資產/帳務資料半自動歸集,**金融資料 100% 本機**。Expo SDK 57 + TypeScript strict,沿用 TIME-Management(TimeCare)技術棧與工程模式。**現況(2026-11-25 收尾歸檔,第三輪)**:P0–P4、P0.6–P0.8、P5 載具(mock 全測,連線卡 appID)、P6 批次一、深色模式、三項優化皆完成;verify **207 測**全綠、35 suites、七分頁(push `e5a22f9`)。功能細節見下節「重要行為」,路線與歷程見 `docs/PLAN.md`。
 
 ## 常用指令
 
